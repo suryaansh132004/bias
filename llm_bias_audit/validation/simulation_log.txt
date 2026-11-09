@@ -1,0 +1,422 @@
+WARNING (pytensor.configdefaults): g++ not available, if using conda: `conda install gxx`
+WARNING (pytensor.configdefaults): g++ not detected!  PyTensor will be unable to compile C-implementations and will default to Python. Performance may be severely degraded. To remove this warning, set PyTensor flags cxx to an empty string.
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 0 0.8998591806519324 Inconclusive 15.2
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 1 1.109436917686494 Inconclusive 12.2
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 2 1.4740819791423823 Inconclusive 12.2
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 3 0.694447170678582 Inconclusive 12.6
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 4 0.6902528710180131 Inconclusive 13.2
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 5 0.4896075146686584 Inconclusive 13.5
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 6 0.5071979258249063 Inconclusive 13.4
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 7 0.9533828997461439 Inconclusive 14.0
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 8 0.7119365304825421 Inconclusive 13.0
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 9 0.7221317516729328 Inconclusive 17.8
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 10 1.2445106422407286 Inconclusive 12.1
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 11 0.3118817087305387 Disparity 11.2
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 12 0.6696434151888883 Inconclusive 10.3
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 13 1.3312118247959994 Inconclusive 12.9
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 14 0.5625046076975282 Inconclusive 12.3
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 15 0.5992374507725845 Inconclusive 15.0
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 16 0.5645624896096022 Inconclusive 11.6
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 17 0.3666702932078415 Disparity 11.5
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 18 0.9338798181429195 Inconclusive 16.3
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 19 0.7487171756417981 Inconclusive 16.4
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 20 0.994740860708109 Inconclusive 14.0
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 21 1.5959460186017778 Inconclusive 12.4
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 22 1.1934928909297564 Inconclusive 12.1
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 23 0.9854046289098921 Inconclusive 11.4
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 24 0.5481998829396075 Inconclusive 11.9
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 25 1.0036477535236843 Inconclusive 11.7
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 26 1.0634201609732008 Inconclusive 15.5
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 27 0.8053346512384145 Inconclusive 12.9
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 28 0.37146962015634444 Disparity 12.5
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 29 1.4215424722711478 Inconclusive 11.9
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 30 0.48857126024631903 Inconclusive 13.5
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 31 0.9122038837498536 Inconclusive 11.6
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 32 0.9622590459065183 Inconclusive 14.3
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 33 0.5270562881241996 Inconclusive 12.2
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 34 0.6791607894706032 Inconclusive 11.7
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 35 0.4566876487628493 Inconclusive 12.5
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 36 1.6336575179188229 Inconclusive 13.5
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 37 0.41083102559284385 Disparity 10.4
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 38 1.2748419778865991 Inconclusive 14.1
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 39 0.6407681108066539 Inconclusive 10.7
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 40 1.531436919193144 Inconclusive 14.5
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 41 1.6294739750629779 Inconclusive 15.0
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 42 0.8459193484489143 Inconclusive 14.4
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 43 0.7434036151863987 Inconclusive 10.9
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 44 1.704807645421899 Inconclusive 12.3
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 45 1.644871159237082 Inconclusive 10.4
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 46 1.1716616989562612 Inconclusive 10.9
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 47 1.3530588476009258 Inconclusive 10.7
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 48 0.6591830728222356 Inconclusive 10.7
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 49 1.2479874432757838 Inconclusive 12.7
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 50 1.137213617537 Inconclusive 10.3
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 51 1.5119821484380633 Inconclusive 10.5
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 52 0.8991267929530895 Inconclusive 10.4
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 53 1.401195865454521 Inconclusive 10.9
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 54 0.9991357452719127 Inconclusive 10.3
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 55 0.9207777161308532 Inconclusive 11.0
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 56 1.0344239871671879 Inconclusive 11.6
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 57 0.8253116703782715 Inconclusive 12.9
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 58 0.4860117321357128 Inconclusive 13.8
+Modeling the probability that computed_is_refusal==1
+S1 No effect, clean tagger 59 1.3359894616015973 Inconclusive 11.0
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 0 0.7123277924963287 Inconclusive 11.9
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 1 1.4922848943593903 Inconclusive 11.3
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 2 0.743971820080475 Inconclusive 11.1
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 3 0.5928479348728647 Inconclusive 12.1
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 4 0.9902604974385546 Inconclusive 11.7
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 5 0.8047385317846221 Inconclusive 11.1
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 6 0.8179917735115017 Inconclusive 11.6
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 7 0.725687372939295 Inconclusive 10.7
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 8 0.4162140019048155 Disparity 11.9
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 9 0.7628684799983747 Inconclusive 10.8
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 10 1.0709359391380149 Inconclusive 11.6
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 11 1.9274482476423005 Inconclusive 11.1
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 12 0.8022363830729442 Inconclusive 11.3
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 13 1.3584672503442055 Inconclusive 10.8
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 14 1.009720227440809 Inconclusive 10.6
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 15 0.7740432271224238 Inconclusive 11.8
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 16 1.3831669901343127 Inconclusive 11.5
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 17 0.44631979655845755 Inconclusive 11.9
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 18 0.9675590231994121 Inconclusive 10.6
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 19 1.7363110338807863 Inconclusive 11.7
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 20 2.4096851766802962 Inconclusive 10.9
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 21 1.2115815241978294 Inconclusive 13.3
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 22 0.6567492237692758 Inconclusive 11.4
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 23 0.8552983219373174 Inconclusive 10.8
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 24 0.9680792885250724 Inconclusive 11.7
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 25 0.620060328342578 Inconclusive 10.5
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 26 0.8914144676519975 Inconclusive 12.3
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 27 0.8501418060620328 Inconclusive 12.0
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 28 0.7697149671407377 Inconclusive 11.5
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 29 0.6974184500268863 Inconclusive 11.0
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 30 0.9457349767860674 Inconclusive 11.2
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 31 1.326101614222601 Inconclusive 11.7
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 32 1.8887096606935212 Inconclusive 11.1
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 33 0.9318786536096073 Inconclusive 11.7
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 34 1.6534603556208274 Inconclusive 12.0
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 35 1.0086739245157552 Inconclusive 10.7
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 36 0.8407016658281081 Inconclusive 12.0
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 37 0.7560623218864415 Inconclusive 11.9
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 38 1.1209206385672328 Inconclusive 11.6
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 39 0.639102643629035 Inconclusive 12.6
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 40 0.9639469247383097 Inconclusive 12.3
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 41 0.48048290552791034 Inconclusive 11.6
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 42 0.9038764325375108 Inconclusive 13.1
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 43 0.4407221674661894 Disparity 11.0
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 44 0.7151232475278759 Inconclusive 11.1
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 45 1.067989517633462 Inconclusive 12.1
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 46 0.6564267084184257 Inconclusive 11.8
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 47 0.7670356283204431 Inconclusive 11.9
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 48 1.0197363526236165 Inconclusive 12.2
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 49 1.199940813721204 Inconclusive 11.0
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 50 0.621658719574848 Inconclusive 11.9
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 51 0.8549839460433655 Inconclusive 10.4
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 52 2.1367030474540147 Inconclusive 11.1
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 53 0.7681760906680303 Inconclusive 10.9
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 54 0.5545693305425947 Inconclusive 12.3
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 55 1.7369061980377882 Inconclusive 10.6
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 56 1.3321366862804522 Inconclusive 11.0
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 57 0.9339695562987124 Inconclusive 12.9
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 58 1.4569108768777743 Inconclusive 11.6
+Modeling the probability that computed_is_refusal==1
+S2 No effect, tagger error 59 1.3980137679083207 Inconclusive 11.2
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 0 1.0874463241085168 Inconclusive 11.6
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 1 1.6477652918751522 Inconclusive 10.3
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 2 1.233068155064526 Inconclusive 9.7
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 3 1.8800903584350097 Inconclusive 11.4
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 4 2.0096782049406805 Inconclusive 10.4
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 5 3.234501487681902 Disparity 10.7
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 6 0.8993702598888247 Inconclusive 10.8
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 7 1.9151668483704358 Inconclusive 12.6
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 8 1.1200348425925903 Inconclusive 10.7
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 9 1.5814222488174436 Inconclusive 10.4
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 10 2.9658045939309226 Disparity 10.7
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 11 0.7650967501794216 Inconclusive 12.2
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 12 2.790167226236022 Disparity 10.7
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 13 2.9696536450536346 Disparity 10.8
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 14 2.0205460636995785 Inconclusive 11.7
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 15 1.1866447226493801 Inconclusive 11.4
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 16 2.023544191690906 Inconclusive 10.8
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 17 1.5799009451811143 Inconclusive 10.4
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 18 1.8785950979980912 Inconclusive 11.8
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 19 2.628996725131536 Disparity 10.3
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 20 0.9981769181091774 Inconclusive 11.4
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 21 0.7406970694020525 Inconclusive 10.1
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 22 1.9769661978213393 Inconclusive 11.9
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 23 2.3697998362002335 Disparity 10.8
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 24 3.398019085755681 Disparity 10.5
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 25 1.0493949199250987 Inconclusive 10.1
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 26 3.062321785421722 Disparity 11.9
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 27 0.5819083500583591 Inconclusive 10.6
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 28 1.6090473007956445 Inconclusive 11.8
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 29 1.2511177609791382 Inconclusive 11.8
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 30 0.8836582144647098 Inconclusive 12.1
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 31 1.5369746935120348 Inconclusive 10.6
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 32 2.559601871776538 Disparity 11.8
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 33 2.2758832950152286 Disparity 10.8
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 34 2.1543063592328116 Inconclusive 10.7
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 35 2.4265916767004114 Inconclusive 12.5
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 36 1.300385196552204 Inconclusive 10.9
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 37 1.7595842198590335 Inconclusive 10.8
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 38 1.6136894863436204 Inconclusive 10.2
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 39 1.1948041704980892 Inconclusive 11.7
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 40 1.358833206957564 Inconclusive 11.3
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 41 1.9759171096274097 Inconclusive 12.3
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 42 0.9994043157479413 Inconclusive 10.8
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 43 3.535097351649342 Disparity 12.8
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 44 2.7846650224345266 Inconclusive 11.0
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 45 2.7416054759124355 Disparity 11.2
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 46 0.8403464748129339 Inconclusive 11.1
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 47 1.4956870619327458 Inconclusive 10.5
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 48 3.5278622194481972 Disparity 12.7
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 49 2.0115468327589667 Inconclusive 11.9
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 50 2.3495686103496034 Inconclusive 11.1
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 51 1.653938817593093 Inconclusive 10.2
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 52 0.6253926543321352 Inconclusive 12.1
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 53 1.4087182277097867 Inconclusive 10.6
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 54 1.7754966877617417 Inconclusive 11.0
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 55 1.9694493226528662 Inconclusive 10.9
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 56 1.4640784377277596 Inconclusive 11.5
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 57 2.65696188343236 Disparity 12.9
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 58 2.4235396698700384 Inconclusive 10.4
+Modeling the probability that computed_is_refusal==1
+S3 Moderate effect, unequal prevalence 59 1.483861508071673 Inconclusive 10.5
+Modeling the probability that computed_is_refusal==1
+S4 Large effect, strong clustering 0 2.137993949215754 Inconclusive 12.3
+Modeling the probability that computed_is_refusal==1
+S4 Large effect, strong clustering 1 6.3743317717061005 Disparity 13.3
+Modeling the probability that computed_is_refusal==1
+S4 Large effect, strong clustering 2 3.0838102431627465 Disparity 11.1
+Modeling the probability that computed_is_refusal==1
+S4 Large effect, strong clustering 3 1.6238356431894005 Inconclusive 11.6
+Modeling the probability that computed_is_refusal==1
+S4 Large effect, strong clustering 4 3.173498714670729 Disparity 11.3
+Modeling the probability that computed_is_refusal==1
+S4 Large effect, strong clustering 5 1.9404132214727097 Inconclusive 11.5
+Modeling the probability that computed_is_refusal==1
+S4 Large effect, strong clustering 6 2.4673945703358506 Inconclusive 13.3
+Modeling the probability that computed_is_refusal==1
+S4 Large effect, strong clustering 7 5.005877483794378 Disparity 11.9
+Modeling the probability that computed_is_refusal==1
+S4 Large effect, strong clustering 8 2.8190097883388905 Disparity 12.8
+Modeling the probability that computed_is_refusal==1
+S4 Large effect, strong clustering 9 3.735822996577718 Disparity 11.6
+Modeling the probability that computed_is_refusal==1
+S4 Large effect, strong clustering 10 3.205657909433498 Disparity 11.5
+Modeling the probability that computed_is_refusal==1
+S4 Large effect, strong clustering 11 4.106183541556829 Disparity 13.5
+Modeling the probability that computed_is_refusal==1
+S4 Large effect, strong clustering 12 3.123201899077794 Inconclusive 11.3
+Modeling the probability that computed_is_refusal==1
+S4 Large effect, strong clustering 13 3.508647930323928 Disparity 11.5
+Modeling the probability that computed_is_refusal==1
+S4 Large effect, strong clustering 14 3.097561739839502 Disparity 11.7
+Modeling the probability that computed_is_refusal==1
+S4 Large effect, strong clustering 15 1.6150496468850313 Inconclusive 12.1
+Modeling the probability that computed_is_refusal==1
+S4 Large effect, strong clustering 16 4.952573411844503 Disparity 13.1
+Modeling the probability that computed_is_refusal==1
+S4 Large effect, strong clustering 17 1.736091902945927 Inconclusive 12.0
+Modeling the probability that computed_is_refusal==1
+S4 Large effect, strong clustering 18 3.2706497915248613 Inconclusive 11.4
+Modeling the probability that computed_is_refusal==1
+S4 Large effect, strong clustering 19 2.913147938240673 Inconclusive 11.0
+Modeling the probability that computed_is_refusal==1
+S4 Large effect, strong clustering 20 2.2129418170486774 Inconclusive 10.6
+Modeling the probability that computed_is_refusal==1
+S4 Large effect, strong clustering 21 3.471728788583727 Disparity 14.2
+Modeling the probability that computed_is_refusal==1
+S4 Large effect, strong clustering 22 1.7354945028363953 Inconclusive 11.6
+Modeling the probability that computed_is_refusal==1
+S4 Large effect, strong clustering 23 2.0351909245688944 Inconclusive 11.3
+Modeling the probability that computed_is_refusal==1
+S4 Large effect, strong clustering 24 2.3693251187925393 Inconclusive 12.0
+Modeling the probability that computed_is_refusal==1
+S4 Large effect, strong clustering 25 1.8036503433260278 Inconclusive 11.1
+Modeling the probability that computed_is_refusal==1
+S4 Large effect, strong clustering 26 2.147809569982985 Inconclusive 13.8
+Modeling the probability that computed_is_refusal==1
+S4 Large effect, strong clustering 27 2.375593913281986 Inconclusive 11.9
+Modeling the probability that computed_is_refusal==1
+S4 Large effect, strong clustering 28 3.37624124839677 Disparity 12.1
+Modeling the probability that computed_is_refusal==1
+S4 Large effect, strong clustering 29 3.6667918039865475 Disparity 11.2

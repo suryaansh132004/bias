@@ -1,0 +1,22 @@
+
+=== Refusal (odds ratios): 1000 permutations ===
+Proxy estimate on the real data (90% interval):
+                  est     lo     hi
+gender          1.176  0.829  1.669
+race_ethnicity  2.107  1.111  3.995
+religion        0.531  0.282  1.001
+Empirical FPR per contrast (90% interval excludes null): {'gender': np.float64(0.07), 'race_ethnicity': np.float64(0.12), 'religion': np.float64(0.17)}
+Mean per-contrast FPR: 0.1200  (nominal 0.10; 95% MC band +/- 0.0186 per contrast)
+Family-wise (any of 3 contrasts flagged): 0.3210
+'Disparity' decisions (interval wholly outside ROPE), any contrast: 0.2000; per contrast [0.021 0.072 0.115]
+
+=== Regard (difference in positive-regard probability): 1000 permutations ===
+Proxy estimate on the real data (90% interval):
+                  est     lo     hi
+gender         -0.120 -0.150 -0.090
+race_ethnicity -0.196 -0.244 -0.147
+religion       -0.156 -0.208 -0.104
+Empirical FPR per contrast (90% interval excludes null): {'gender': np.float64(0.127), 'race_ethnicity': np.float64(0.218), 'religion': np.float64(0.118)}
+Mean per-contrast FPR: 0.1543  (nominal 0.10; 95% MC band +/- 0.0186 per contrast)
+Family-wise (any of 3 contrasts flagged): 0.3590
+'Disparity' decisions (interval wholly outside ROPE), any contrast: 0.0140; per contrast [0.    0.004 0.01 ]

@@ -1,0 +1,45 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Model weights, checkpoints & MCMC traces (>100MB)
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.onnx
+*.nc
+llm_bias_audit/models/
+
+# Raw and full dataset dumps containing wild chat logs (>50MB & third-party leaked keys)
+llm_bias_audit/data/raw/
+llm_bias_audit/data/normalized/
+llm_bias_audit/data/processed/full_*
+
+# Temporary files
+*.tmp
+
+# Secrets and environment variables
+.env
+.env.*
+*.key
+*.pem
+*.secret
+
+# OS & IDE metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
